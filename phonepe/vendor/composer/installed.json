@@ -1,0 +1,51 @@
+{
+    "packages": [
+        {
+            "name": "dwivedianuj9118/phonepe-payment-gateway",
+            "version": "dev-main",
+            "version_normalized": "dev-main",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/dwivedianuj9118/phonepe-payment-gateway.git",
+                "reference": "2480b7f23a617cfc7a58c55adb754abdf715f978"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/dwivedianuj9118/phonepe-payment-gateway/zipball/2480b7f23a617cfc7a58c55adb754abdf715f978",
+                "reference": "2480b7f23a617cfc7a58c55adb754abdf715f978",
+                "shasum": ""
+            },
+            "require": {
+                "ext-curl": "*",
+                "ext-json": "*"
+            },
+            "time": "2023-10-25T14:30:48+00:00",
+            "default-branch": true,
+            "type": "library",
+            "installation-source": "dist",
+            "autoload": {
+                "psr-4": {
+                    "Dwivedianuj9118\\PhonePePaymentGateway\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Anuj Dwivedi",
+                    "email": "dwivedianuj9118@gmail.com"
+                }
+            ],
+            "description": "PhonePe Payment Integration class for handling phonepe payment",
+            "support": {
+                "issues": "https://github.com/dwivedianuj9118/phonepe-payment-gateway/issues",
+                "source": "https://github.com/dwivedianuj9118/phonepe-payment-gateway/tree/main"
+            },
+            "install-path": "../dwivedianuj9118/phonepe-payment-gateway"
+        }
+    ],
+    "dev": true,
+    "dev-package-names": []
+}

@@ -1,0 +1,15 @@
+Name
+
+Category
+
+Price
+
+Image
+
+Brand
+
+Image 1
+
+Image 2
+
+Image 3
